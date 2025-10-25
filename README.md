@@ -7,6 +7,8 @@ combinando la terminal con Neovim para una captura rápida de ideas.
 
 Inspirado por el post de este blog: https://mischavandenburg.com/zet/neovim-zettelkasten/
 
+Se puede encontrar mi apunte sobre el tema en: https://apunteimpensado.com/tomar-notas-con-el-metodo-zettelkasten-usando-bash-neovim-markdown/
+
 FUNCIONAMIENTO PRINCIPAL:
 
 1. VALIDACIÓN DEL ENTORNO:
@@ -19,7 +21,7 @@ FUNCIONAMIENTO PRINCIPAL:
    Opción 1: Modo interactivo (sin argumentos)
    $ ./nota
 
-   > > Solicita nombre del archivo
+   Solicita nombre del archivo
 
    Opción 2: Con argumento
    $ ./nota mi_idea
